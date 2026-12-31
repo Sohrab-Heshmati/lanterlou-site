@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merci : Lanterlou</title>
+<meta name="claude:search" content="Page d accueil d une marque de contes pour enfants, avec logo, illustration de forêt en papier découpé, deux cartes (conte en vidéo, livre) et un encart de contact pour les parents. Mini-site vitrine, site de marque jeunesse.">
+<meta name="description" content="Lanterlou raconte les grands contes aux enfants de 3 à 7 ans, en vidéo et en livre, dans leur langue.">
+<style>
+@font-face{font-family:"Young Serif";src:url(assets/YoungSerif.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Nunito";src:url(assets/Nunito.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito";src:url(assets/Nunito-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{--nuit:#1F2A44;--creme:#F7F1E4;--ocre:#C8963E;--flamme:#F0A032}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--nuit);font:18px/1.6 Nunito,system-ui,sans-serif}
+header{padding:28px 20px 0;text-align:center}
+header img{width:min(340px,70vw);height:auto}
+.hero{max-width:1100px;margin:24px auto 0;padding:0 20px}
+.hero img{width:100%;border-radius:18px;display:block}
+.accroche{max-width:760px;margin:36px auto;padding:0 20px;text-align:center}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(28px,4.5vw,44px);margin:0 0 14px}
+h2{font-size:30px;margin:0 0 10px}
+.phrase{font-family:"Young Serif",Georgia,serif;font-size:22px;color:var(--ocre)}
+.grille{max-width:1100px;margin:20px auto 50px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.carte{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(31,42,68,.08)}
+.carte img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.carte div{padding:20px 22px 24px}
+.bientot{display:inline-block;background:var(--nuit);color:var(--creme);border-radius:30px;padding:4px 14px;font-size:14px;font-weight:700}
+.parents{background:var(--nuit);color:var(--creme);padding:46px 20px;text-align:center}
+.parents p{max-width:680px;margin:0 auto 12px}
+.parents a{color:var(--flamme);font-weight:700}
+.f{max-width:620px;margin:20px auto 0;text-align:left;display:grid;gap:14px}
+.choix{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.choix label{background:rgba(247,241,228,.12);border:1px solid rgba(247,241,228,.35);border-radius:30px;padding:8px 14px;cursor:pointer;font-size:15px}
+.choix input{accent-color:var(--flamme);margin-right:6px}
+.note{border:0;padding:0;margin:0;display:flex;flex-direction:row-reverse;justify-content:center;gap:4px}
+.note legend{width:100%;text-align:center;font-size:15px;margin-bottom:4px}
+.note input{position:absolute;opacity:0}.note label{font-size:34px;color:rgba(247,241,228,.35);cursor:pointer}
+.note input:checked~label,.note label:hover,.note label:hover~label{color:var(--flamme)}
+.champ{display:grid;gap:6px;font-size:15px}
+.champ textarea,.champ input{font:16px Nunito,sans-serif;padding:12px;border-radius:10px;border:0;background:var(--creme);color:var(--nuit)}
+.case{font-size:14px;display:flex;gap:8px;align-items:flex-start}
+.piege{position:absolute;left:-9999px}
+.f button{justify-self:center;background:var(--flamme);color:var(--nuit);font:700 17px Nunito,sans-serif;border:0;border-radius:30px;padding:12px 34px;cursor:pointer}
+.mini{font-size:13px;opacity:.8;text-align:center}
+.inscr{max-width:900px;margin:0 auto 50px;padding:34px 22px;background:#fff;border-radius:18px;box-shadow:0 2px 12px rgba(31,42,68,.08)}
+.inscr h2{text-align:center}.inscr>p{text-align:center;max-width:640px;margin:0 auto 18px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.inscr .champ input,.inscr .champ select{font:16px Nunito,sans-serif;padding:12px;border-radius:10px;border:1px solid #d9cfbb;background:var(--creme);color:var(--nuit)}
+.anniv{border:1px dashed var(--ocre);border-radius:14px;padding:14px 16px;margin:6px 0}
+.anniv legend{padding:0 6px;font-weight:700;color:var(--ocre)}
+.vote{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0 4px}
+.vote label{border:1px solid #d9cfbb;border-radius:30px;padding:8px 14px;font-size:15px;cursor:pointer;background:var(--creme)}
+.vote input{accent-color:var(--ocre);margin-right:6px}
+.inscr button{display:block;margin:16px auto 0;background:var(--nuit);color:var(--creme);font:700 17px Nunito,sans-serif;border:0;border-radius:30px;padding:12px 34px;cursor:pointer}
+.inscr .mini{color:var(--nuit)}
+footer{padding:26px 20px;text-align:center;font-size:14px}
+footer a{color:var(--nuit)}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="assets/logo.png" alt="Lanterlou"></a></header>
+<section class="accroche">
+<h1>Merci !</h1>
+<p id="m">Votre message est bien arrivé. Nous lisons chaque message.</p>
+<p><a href="/" style="color:var(--nuit);font-weight:700">Revenir aux contes</a></p>
+</section>
+<script>if(location.search.indexOf('i=1')>-1){document.getElementById('m').textContent="Votre inscription est bien enregistrée. Vous recevrez un e-mail pour la confirmer.";}</script>
+<footer><a href="mentions-legales.html">Mentions légales et données personnelles</a> · Ce site ne dépose aucun cookie.</footer>
+</body>
+</html>
