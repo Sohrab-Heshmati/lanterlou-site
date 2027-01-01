@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lanterlou : les grands contes, racontés aux enfants</title>
-<meta name="claude:search" content="Page d accueil d une marque de contes pour enfants, avec logo, illustration de forêt en papier découpé, deux cartes (conte en vidéo, livre) et un encart de contact pour les parents. Mini-site vitrine, site de marque jeunesse.">
+<meta name="claude:search" content="Page d accueil d une marque de contes pour enfants, avec logo, illustration de forêt, cartes des contes en vidéo et du livre et un encart de contact pour les parents. Mini-site vitrine, site de marque jeunesse.">
 <meta name="description" content="Lanterlou raconte les grands contes aux enfants de 3 à 7 ans, en vidéo et en livre, dans leur langue.">
 <style>
 @font-face{font-family:"Young Serif";src:url(assets/YoungSerif.ttf) format("truetype");font-display:swap}
@@ -69,18 +69,21 @@ footer a{color:var(--nuit)}
 <section class="grille">
 <article class="carte"><img src="assets/meregrand.jpg" alt="La mère-grand coud la cape rouge"><div><h2>Le Petit Chaperon rouge</h2><p>Notre premier conte, d'après Charles Perrault et les frères Grimm, en dessin animé de 5 minutes.</p><a class="bientot" style="background:var(--flamme);color:var(--nuit);text-decoration:none" href="https://www.youtube.com/watch?v=KteFIDCHknM" target="_blank" rel="noopener">Regarder sur YouTube</a></div></article>
 <article class="carte"><img src="assets/boucledor.jpg" alt="Les trois ours devant leur maison au toit de chaume"><div><h2>Boucle d'or et les trois ours</h2><p>Notre deuxième conte, d'après Robert Southey, en dessin animé de 4 minutes.</p><a class="bientot" style="background:var(--flamme);color:var(--nuit);text-decoration:none" href="https://www.youtube.com/watch?v=ULUA2aHKA-0" target="_blank" rel="noopener">Regarder sur YouTube</a></div></article>
-<article class="carte"><img src="assets/fleurs.jpg" alt="Le Petit Chaperon rouge cueille des fleurs"><div><h2>Le livre</h2><p>Le même conte, en album illustré de 32 pages, pour le lire le soir avec votre enfant.</p><span class="bientot">Bientôt sur Amazon</span> <a href="#nouvelles" style="font-size:14px;margin-left:8px">Me prévenir</a></div></article>
+<article class="carte"><img src="assets/cochons.jpg" alt="Le loup devant la maison de briques"><div><h2>Les Trois Petits Cochons</h2><p>D'après Joseph Jacobs, en dessin animé de 4 minutes.</p><a class="bientot" style="background:var(--flamme);color:var(--nuit);text-decoration:none" href="https://www.youtube.com/watch?v=e5xaAJs_i0o" target="_blank" rel="noopener">Regarder sur YouTube</a></div></article>
+<article class="carte"><img src="assets/lievre.jpg" alt="Le lièvre et la tortue près du grand chêne et du drapeau rouge"><div><h2>Le Lièvre et la Tortue</h2><p>La fable de Jean de La Fontaine, en dessin animé de 4 minutes.</p><a class="bientot" style="background:var(--flamme);color:var(--nuit);text-decoration:none" href="https://www.youtube.com/watch?v=zrVQ3aMrN5g" target="_blank" rel="noopener">Regarder sur YouTube</a></div></article>
+<article class="carte"><img src="assets/poule.jpg" alt="La petite poule rousse, ses poussins, le chat, le chien et le canard"><div><h2>La Petite Poule rousse</h2><p>Le conte populaire « The Little Red Hen », en dessin animé de 3 minutes.</p><a class="bientot" style="background:var(--flamme);color:var(--nuit);text-decoration:none" href="https://www.youtube.com/watch?v=tp0jVRl-wws" target="_blank" rel="noopener">Regarder sur YouTube</a></div></article>
+<article class="carte"><img src="assets/fleurs.jpg" alt="Le Petit Chaperon rouge cueille des fleurs"><div><h2>Le livre</h2><p>Le Petit Chaperon rouge, en album illustré de 32 pages, pour le lire le soir avec votre enfant.</p><span class="bientot">Bientôt sur Amazon</span> <a href="#nouvelles" style="font-size:14px;margin-left:8px">Me prévenir</a></div></article>
 </section>
 <section class="inscr" id="nouvelles">
 <h2>Recevoir les nouveaux contes</h2>
-<p>Un e-mail de temps en temps : la sortie d'un conte ou d'un livre, dans votre langue. En cadeau de bienvenue, un coloriage en papier découpé du Petit Chaperon rouge à imprimer.</p>
+<p>Un e-mail de temps en temps : la sortie d'un conte ou d'un livre, dans votre langue. En cadeau de bienvenue, un coloriage du Petit Chaperon rouge à imprimer.</p>
 <form class="f" action="https://o2finance.app.n8n.cloud/webhook/lanterlou-formulaire" method="post" style="max-width:none">
 <input type="hidden" name="objet" value="inscription"><input type="hidden" name="retour" value="inscription">
 <div class="g2">
 <label class="champ">Votre prénom<input type="text" name="prenom" maxlength="40" autocomplete="given-name"></label>
 <label class="champ">Votre e-mail<input type="email" name="email" maxlength="120" required autocomplete="email"></label>
 <label class="champ">Langue des contes<select name="langue"><option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option><option value="de">Allemand</option><option value="it">Italien</option><option value="ar">Arabe</option><option value="fa">Persan</option><option value="autre">Autre</option></select></label>
-<label class="champ">Me prévenir de la sortie de<select name="sortie"><option value="tout">Tous les contes et livres</option><option value="livre">Le Chaperon rouge en livre</option><option value="contes">Les prochains contes en vidéo</option></select></label>
+<label class="champ">Me prévenir de la sortie de<select name="sortie"><option value="tout">Tous les contes et livres</option><option value="livre">Le Petit Chaperon rouge en livre</option><option value="contes">Les prochains contes en vidéo</option></select></label>
 </div>
 <fieldset class="anniv"><legend>Une surprise pour son anniversaire (facultatif)</legend>
 <p class="mini" style="text-align:left;margin:0 0 10px">Le mois de son anniversaire, nous vous envoyons un coloriage à son prénom. Seuls le prénom et le mois sont demandés, jamais la date complète.</p>
@@ -92,7 +95,6 @@ footer a{color:var(--nuit)}
 </fieldset>
 <p style="text-align:center;margin:12px 0 4px;font-weight:700">Et le prochain conte, ce serait…</p>
 <div class="vote" role="radiogroup" aria-label="Prochain conte">
-<label><input type="radio" name="vote" value="trois-petits-cochons"> Les Trois Petits Cochons</label>
 <label><input type="radio" name="vote" value="vilain-petit-canard"> Le Vilain Petit Canard</label>
 <label><input type="radio" name="vote" value="cendrillon"> Cendrillon</label>
 <label><input type="radio" name="vote" value="jack-haricot"> Jack et le haricot magique</label>
